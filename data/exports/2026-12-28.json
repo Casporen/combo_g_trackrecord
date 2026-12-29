@@ -1,0 +1,19 @@
+{
+ "account": "0xD2725bfEC6C67b3ef943550DE1d947959Ea1B05E",
+ "counts": {
+  "fills": 0,
+  "funding": 0,
+  "ledger": 0
+ },
+ "day_utc": "2026-12-28",
+ "fills": [],
+ "funding": [],
+ "generated_at": "2026-12-29T00:10:57Z",
+ "ledger_updates": [],
+ "schema": "combo_g_trackrecord.daily_export.v1",
+ "source": "api.hyperliquid.xyz/info (public, read-only)",
+ "window_ms": [
+  1798416000000,
+  1798502400000
+ ]
+}
